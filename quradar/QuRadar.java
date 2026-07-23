@@ -15,7 +15,7 @@ public class QuRadar {
         this.rules = new ArrayList<>(rules);
     }
  
-    /** Allows registering more rules later without recreating the radar. */
+    
     public void addRule(ViolationRule rule) {
         this.rules.add(rule);
     }
